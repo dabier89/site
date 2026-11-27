@@ -180,3 +180,4 @@ header nav a[aria-current="page"]{text-decoration:underline;text-decoration-colo
 @media(max-width:750px){.whats-float{right:16px;bottom:16px;width:58px;height:58px;padding:0;justify-content:center;border-radius:50%}.whats-float span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
 @media(prefers-reduced-motion:reduce){.whats-float{transition:none}}
 @media(max-width:750px){footer .footer-line{padding-bottom:96px}}
+@media(max-width:750px){.bio .more-link.bio-more{display:table;margin:22px 0 0}}
