@@ -1,6 +1,58 @@
 # Artigos do blog — cada um: slug, título, categoria, data, resumo, corpo (HTML), referências
 POSTS=[
 dict(
+slug='endometriose-e-fertilidade',
+title='Endometriose e fertilidade: é possível engravidar?',
+cat='Endometriose', date='2026-12-01',
+desc='Ter endometriose não significa que você não poderá engravidar. Entenda como a doença afeta a fertilidade e quais caminhos existem para quem deseja ter filhos.',
+body='''
+<p class="lead">Receber o diagnóstico de endometriose costuma trazer uma pergunta logo em seguida: “vou conseguir engravidar?”. A resposta, para muitas mulheres, é sim. A endometriose pode dificultar a gravidez, mas não é sinônimo de infertilidade, e hoje existem diferentes caminhos para quem deseja ter filhos. O mais importante é planejar com antecedência e com informação de qualidade.</p>
+<h2>Qual é a relação entre endometriose e fertilidade?</h2>
+<p>A endometriose é uma doença inflamatória em que um tecido parecido com o endométrio (o revestimento interno do útero) cresce fora do útero. Ela é mais frequente entre as mulheres com dificuldade para engravidar: segundo a diretriz da Sociedade Europeia de Reprodução Humana e Embriologia (ESHRE, 2022), a doença pode estar presente em até metade das mulheres com infertilidade.</p>
+<p>Isso não quer dizer que toda mulher com endometriose terá dificuldade. Muitas engravidam naturalmente, inclusive algumas que só descobrem a doença depois. O impacto varia de pessoa para pessoa e depende, entre outros fatores, da extensão da doença, da idade e da reserva ovariana.</p>
+<h2>Por que a endometriose pode dificultar a gravidez</h2>
+<p>Ainda não se conhecem todos os mecanismos, mas os estudos apontam alguns caminhos pelos quais a doença pode interferir:</p>
+<ul>
+<li><strong>Inflamação na pelve:</strong> o ambiente inflamatório pode prejudicar o encontro entre o óvulo e o espermatozoide e o desenvolvimento inicial do embrião.</li>
+<li><strong>Aderências e alterações da anatomia:</strong> a doença pode “colar” órgãos entre si e comprometer as trompas, que levam o óvulo até o útero.</li>
+<li><strong>Endometriomas:</strong> são cistos de endometriose no ovário, que podem afetar a reserva ovariana, ou seja, a quantidade de óvulos disponíveis.</li>
+<li><strong>Receptividade do útero:</strong> há indícios de que o endométrio de algumas mulheres com endometriose seja menos favorável à implantação do embrião.</li>
+</ul>
+<h2>O que precisa ser avaliado</h2>
+<p>Para quem deseja engravidar, a avaliação vai além de confirmar a endometriose. Os pontos mais importantes são:</p>
+<ul>
+<li><strong>Idade:</strong> a fertilidade feminina diminui com o passar dos anos, com ou sem endometriose, e isso pesa muito na escolha do tratamento.</li>
+<li><strong>Reserva ovariana:</strong> avaliada pela dosagem do hormônio antimülleriano (HAM) no sangue e pela contagem de folículos antrais (pequenas bolsas com óvulos visíveis no ultrassom).</li>
+<li><strong>Mapeamento da doença:</strong> o ultrassom transvaginal com preparo intestinal ou a ressonância magnética mostram onde estão as lesões, se há endometriomas e se as trompas podem estar comprometidas.</li>
+<li><strong>O casal:</strong> o espermograma do parceiro faz parte da investigação, porque outros fatores também influenciam a chance de gravidez.</li>
+<li><strong>Os sintomas e os planos:</strong> a intensidade da dor e o tempo que o casal pode esperar também orientam a decisão.</li>
+</ul>
+<h2>Quais são os caminhos possíveis</h2>
+<p>Não existe um tratamento único que sirva para todas. A diretriz da ESHRE descreve algumas opções, que são combinadas conforme cada caso:</p>
+<ul>
+<li><strong>Tentar engravidar naturalmente:</strong> pode ser uma opção para mulheres mais jovens, com boa reserva ovariana, trompas preservadas e doença menos extensa, com acompanhamento e prazo definido.</li>
+<li><strong>Cirurgia por videolaparoscopia:</strong> nas formas iniciais da doença, a retirada das lesões pode aumentar as chances de gravidez natural. Nas formas profundas e nos endometriomas, o benefício para a fertilidade é menos claro, e a indicação costuma levar em conta principalmente a dor.</li>
+<li><strong>Inseminação intrauterina com estímulo ovariano:</strong> pode ser considerada nas formas iniciais, quando as trompas estão pérvias (abertas).</li>
+<li><strong>Fertilização in vitro (FIV):</strong> costuma ser indicada quando as trompas estão comprometidas, quando há fator masculino, quando outras tentativas não deram certo ou quando o prognóstico após a cirurgia é desfavorável. A diretriz considera a FIV segura para mulheres com endometriose, sem aumento da recorrência da doença.</li>
+</ul>
+<p>Depois de uma cirurgia, existe um índice chamado Índice de Fertilidade na Endometriose (EFI), calculado com base nos achados da operação, que ajuda a estimar a chance de gravidez natural e a decidir se vale a pena tentar sem tratamento ou partir para a reprodução assistida.</p>
+<p>Um ponto que surpreende muitas pacientes: os remédios hormonais usados para controlar a dor, como pílulas e progestagênios, não aumentam a fertilidade. Eles são importantes para o controle dos sintomas, mas a diretriz não recomenda usá-los com o único objetivo de melhorar as chances de gravidez, já que impedem a ovulação enquanto estão em uso.</p>
+<h2>Operar antes de tentar engravidar?</h2>
+<p>Essa é uma das decisões mais delicadas. A cirurgia pode aliviar a dor e, em alguns casos, melhorar as chances de gravidez natural. Por outro lado, a retirada de endometriomas pode reduzir a reserva ovariana: uma revisão de estudos mostrou queda significativa do hormônio antimülleriano após esse tipo de cirurgia, que persistiu por até um ano e meio.</p>
+<p>Por isso, a diretriz da ESHRE não recomenda operar endometriomas de rotina antes da fertilização in vitro apenas para aumentar a chance de ter um bebê. A cirurgia pode ser considerada quando há dor importante, quando o cisto dificulta o acesso aos óvulos ou quando há dúvida no diagnóstico. Nas formas profundas, a decisão também deve se basear principalmente nos sintomas e nas preferências da paciente.</p>
+<p>Nos casos de endometriose extensa nos ovários, vale conversar sobre a preservação da fertilidade, como o congelamento de óvulos. A diretriz recomenda discutir os prós e contras dessa possibilidade, reconhecendo que o real benefício para mulheres com endometriose ainda não está estabelecido.</p>
+<h2>E durante a gravidez?</h2>
+<p>A gravidez não é um tratamento para a endometriose. Os sintomas podem melhorar durante a gestação, mas nem sempre isso acontece, e a doença pode voltar depois. Por isso, a diretriz orienta que nenhuma mulher seja aconselhada a engravidar com o objetivo de tratar a endometriose.</p>
+<p>Alguns estudos mostram um risco maior de certas complicações, como aborto no primeiro trimestre, placenta prévia (placenta localizada sobre o colo do útero) e parto prematuro, sobretudo nas formas mais graves da doença. Ainda assim, essas complicações são pouco frequentes, e a diretriz considera que elas não justificam desencorajar a gravidez. O mais importante é que a equipe do pré-natal conheça o seu histórico.</p>
+<div class="callout"><strong>Quando procurar avaliação</strong><p>Se você tem endometriose ou sintomas sugestivos e pensa em engravidar, converse com seu ginecologista antes mesmo de começar a tentar. De modo geral, também é indicado investigar quando a gravidez não acontece após 12 meses de tentativas, ou após 6 meses se você tiver 35 anos ou mais. Cada caso deve ser avaliado individualmente.</p></div>
+''',
+refs=[('Becker CM et al. ESHRE guideline: endometriosis. Hum Reprod Open. 2022','https://doi.org/10.1093/hropen/hoac009'),
+      ('Younis JS et al. Endometrioma surgery: a systematic review and meta-analysis of the effect on antral follicle count and anti-Müllerian hormone. Am J Obstet Gynecol. 2022','https://doi.org/10.1016/j.ajog.2021.06.102'),
+      ('Adamson GD, Pasta DJ. Endometriosis fertility index: the new, validated endometriosis staging system. Fertil Steril. 2010','https://doi.org/10.1016/j.fertnstert.2009.09.035'),
+      ('Vercellini P et al. Association of endometriosis and adenomyosis with pregnancy and infertility. Fertil Steril. 2023','https://doi.org/10.1016/j.fertnstert.2023.03.018')],
+related=['endometriose-profunda-diagnostico','ultrassom-com-preparo-intestinal']
+),
+dict(
 slug='colica-menstrual-forte-e-normal',
 title='Cólica menstrual forte é normal? Quando investigar endometriose',
 cat='Endometriose', date='2026-11-25',

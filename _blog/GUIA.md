@@ -51,7 +51,7 @@ Legenda: [ ] pendente · [x] publicado (com data)
 - [x] Cólica menstrual forte é normal? (2026-11-25)
 - [x] Endometriose profunda: o que é e como é feito o diagnóstico (2026-11-25)
 - [x] Ultrassom com preparo intestinal (2026-11-25)
-- [ ] Endometriose e fertilidade: é possível engravidar?
+- [x] Endometriose e fertilidade: é possível engravidar? (2026-12-01)
 - [ ] Adenomiose: o que é, sintomas e tratamento
 - [ ] Tratamento clínico da endometriose: opções hormonais e quando a cirurgia é indicada
 - [ ] Cirurgia robótica em ginecologia: quando faz sentido
