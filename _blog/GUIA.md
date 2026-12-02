@@ -19,8 +19,11 @@ A pasta `_blog/` não é publicada no site (o GitHub Pages ignora pastas iniciad
 ## Padrão do artigo
 - **Público:** pacientes leigas. Linguagem clara, acolhedora e precisa, em português do Brasil.
   Termos técnicos sempre explicados na primeira vez em que aparecem.
-- **Tamanho:** 900 a 1.400 palavras (5 a 7 minutos de leitura).
-- **Estrutura do `body` (HTML):** um parágrafo de abertura `<p class="lead">`, 4 a 6 seções `<h2>`,
+- **Tamanho (definido com o Dr. Daniel em 01/12/2026):** varia conforme o tema, com texto enxuto, sem repetições.
+  - Perguntas pontuais (ex.: "dor na relação é normal?"): 600 a 800 palavras (3 a 4 minutos de leitura).
+  - Temas amplos: até cerca de 1.000 palavras (5 minutos).
+  - Se o tema pedir mais do que isso, dividir em dois artigos em vez de alongar.
+- **Estrutura do `body` (HTML):** um parágrafo de abertura `<p class="lead">`, 3 a 6 seções `<h2>` (3 a 4 nos artigos curtos),
   listas `<ul>` quando ajudarem e um bloco final
   `<div class="callout"><strong>…</strong><p>…</p></div>`, com sinais de alerta ou quando procurar atendimento.
   Não incluir o aviso de "caráter informativo", as referências nem o quadro do autor: o gerador acrescenta esses itens.
