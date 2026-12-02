@@ -43,7 +43,7 @@ def card(p):
 os.makedirs('blog',exist_ok=True)
 for p in POSTS:
     ld={"@context":"https://schema.org","@type":"MedicalWebPage","headline":p['title'],"description":p['desc'],"datePublished":p['date'],"inLanguage":"pt-BR",
-        "author":{"@type":"Physician","name":"Dr. Daniel Bier Caraça","identifier":"CRM-SP 124916"},"reviewedBy":{"@type":"Physician","name":"Dr. Daniel Bier Caraça"}}
+        "author":{"@type":"Physician","@id":SITE+"/#medico","name":"Dr. Daniel Bier Caraça","identifier":"CRM-SP 124916","url":SITE+"/o-medico.html"},"reviewedBy":{"@id":SITE+"/#medico"}}
     body=f'''<article class="post">
 <div class="post-top"><div class="breadcrumbs"><a href="index.html">Início</a> &nbsp;/&nbsp; <a href="blog.html">Blog</a></div><span class="post-cat">{p['cat']}</span><h1>{p['title']}</h1><div class="post-byline">Por <a href="o-medico.html">Dr. Daniel Bier Caraça</a> · CRM-SP 124.916 &nbsp;|&nbsp; {dt(p['date'])} · {mins(p)} min de leitura</div></div>
 <div class="post-body">{p['body']}
