@@ -30,6 +30,7 @@ def head(title,desc,url,tipo='article',extra=''):
 <meta property="og:url" content="{url}">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
 <link rel="stylesheet" href="assets/estilo.css">
+<script src="assets/analytics.js" defer></script>
 {extra}</head>
 <body>
 '''

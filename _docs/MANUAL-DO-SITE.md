@@ -108,3 +108,10 @@ Atualizado em 27/11/2026.
 - Ferramenta de estatísticas de acesso, para medir a origem das visitas. O Instagram já marca os links com `utm_source=ig`.
 - Fotos novas no Google Perfil da Empresa: o próprio Dr. Daniel vai subir.
 - Gestão do Instagram: tratar numa conversa à parte.
+
+## Medição de visitas (Google Analytics 4)
+- Conta "Dr. Daniel Bier Caraça" na conta Google dabier89@gmail.com, propriedade drdanielcaraca.com.br, ID de medição `G-KHECW3CH9K` (criado em 01/12/2026).
+- Código em `assets/analytics.js`, incluído no `<head>` de todas as páginas e no modelo do blog (`_blog/gerar.py`).
+- LGPD: o Analytics só carrega depois que a visitante clica em "Aceitar" no aviso de cookies. A escolha fica salva no navegador.
+- Eventos de contato: `contato_whatsapp` (links wa.me) e `contato_telefone` (links tel:). Marcados como eventos principais no GA4.
+- Ao criar páginas novas, incluir `<script src="assets/analytics.js" defer></script>` logo após o link do `estilo.css`.
