@@ -113,5 +113,5 @@ Atualizado em 27/11/2026.
 - Conta "Dr. Daniel Bier Caraça" na conta Google dabier89@gmail.com, propriedade drdanielcaraca.com.br, ID de medição `G-KHECW3CH9K` (criado em 01/12/2026).
 - Código em `assets/analytics.js`, incluído no `<head>` de todas as páginas e no modelo do blog (`_blog/gerar.py`).
 - LGPD: o Analytics só carrega depois que a visitante clica em "Aceitar" no aviso de cookies. A escolha fica salva no navegador.
-- Eventos de contato: `contato_whatsapp` (links wa.me) e `contato_telefone` (links tel:). A marcar como eventos principais no GA4 assim que aparecerem no painel (até 24 h após o primeiro clique).
+- Eventos de contato: `contato_whatsapp` (links wa.me) e `contato_telefone` (links tel:). Marcados como eventos principais no GA4 em 04/12/2026.
 - Ao criar páginas novas, incluir `<script src="assets/analytics.js" defer></script>` logo após o link do `estilo.css`.
