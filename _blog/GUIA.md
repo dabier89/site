@@ -55,7 +55,7 @@ Legenda: [ ] pendente · [x] publicado (com data)
 - [x] Endometriose profunda: o que é e como é feito o diagnóstico (2026-11-25)
 - [x] Ultrassom com preparo intestinal (2026-11-25)
 - [x] Endometriose e fertilidade: é possível engravidar? (2026-12-01)
-- [ ] Adenomiose: o que é, sintomas e tratamento
+- [x] Adenomiose: o que é, sintomas e tratamento (2026-12-08)
 - [ ] Tratamento clínico da endometriose: opções hormonais e quando a cirurgia é indicada
 - [ ] Cirurgia robótica em ginecologia: quando faz sentido
 - [ ] Miomas uterinos: quando tratar e quais são as opções

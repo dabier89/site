@@ -1,6 +1,52 @@
 # Artigos do blog — cada um: slug, título, categoria, data, resumo, corpo (HTML), referências
 POSTS=[
 dict(
+slug='adenomiose-sintomas-e-tratamento',
+title='Adenomiose: o que é, quais são os sintomas e como é o tratamento',
+cat='Ginecologia', date='2026-12-08',
+desc='Menstruação muito volumosa e cólica intensa podem ser sinais de adenomiose. Entenda o que é a doença, como é feito o diagnóstico e quais são os tratamentos.',
+body='''
+<p class="lead">Muitas mulheres só ouvem falar de adenomiose quando a palavra aparece no laudo de um ultrassom. Trata-se de uma condição benigna do útero, bastante comum, que pode não causar nenhum sintoma ou, ao contrário, provocar menstruações muito volumosas e cólicas intensas. A boa notícia é que hoje ela pode ser identificada por exames de imagem e há diferentes opções de tratamento.</p>
+<h2>O que é a adenomiose</h2>
+<p>O útero tem duas camadas principais: o endométrio, que reveste a parte de dentro e descama na menstruação, e o miométrio, a parede muscular. Na adenomiose, um tecido semelhante ao endométrio cresce dentro do miométrio. Esse tecido responde aos hormônios do ciclo, provoca inflamação e pode deixar o útero aumentado e mais sensível.</p>
+<p>A adenomiose pode ser <strong>difusa</strong>, espalhada por boa parte da parede do útero, ou <strong>focal</strong>, concentrada em uma área. Quando forma um nódulo bem delimitado, recebe o nome de adenomioma.</p>
+<p>Ela é parente próxima da endometriose, em que esse tecido cresce fora do útero, e as duas aparecem juntas com frequência. Também é comum encontrar adenomiose e miomas no mesmo útero. As causas ainda não são totalmente conhecidas.</p>
+<h2>É uma doença comum?</h2>
+<p>Durante muito tempo, a adenomiose só era diagnosticada depois da retirada do útero, ao microscópio. Por isso, sabe-se pouco sobre sua frequência na população em geral. Com a melhora dos exames de imagem, ela passou a ser identificada mais cedo, inclusive em mulheres jovens. Em um estudo britânico com quase mil mulheres atendidas em um ambulatório de ginecologia, o ultrassom transvaginal encontrou sinais de adenomiose em cerca de 1 em cada 5. A frequência foi maior com o aumento da idade, em quem já tinha engravidado e em quem tinha endometriose.</p>
+<h2>Quais são os sintomas</h2>
+<p>Parte das mulheres não tem sintomas e descobre a adenomiose por acaso. Quando existem, os mais frequentes são:</p>
+<ul>
+<li><strong>Sangramento menstrual aumentado:</strong> menstruações volumosas, com coágulos ou mais longas, que podem levar à anemia (falta de ferro no sangue), com cansaço, fraqueza e falta de ar.</li>
+<li><strong>Cólica menstrual intensa:</strong> muitas vezes piora ao longo dos anos.</li>
+<li><strong>Dor na relação sexual</strong> e <strong>dor pélvica</strong> também fora da menstruação.</li>
+<li><strong>Dificuldade para engravidar</strong> ou abortos de repetição, em alguns casos.</li>
+</ul>
+<p>Esses sintomas não são exclusivos da adenomiose: miomas, pólipos e a endometriose podem causar queixas parecidas, por isso a avaliação completa é importante.</p>
+<h2>Como é feito o diagnóstico</h2>
+<p>Hoje o diagnóstico é feito principalmente por exames de imagem, sem necessidade de cirurgia. O <strong>ultrassom transvaginal</strong> é o exame inicial e, feito por um examinador experiente, identifica bem as alterações típicas da doença.</p>
+<p>A <strong>ressonância magnética</strong> da pelve é uma alternativa ou complemento, útil quando o ultrassom deixa dúvidas ou quando é preciso planejar uma cirurgia. Nas mulheres com sangramento volumoso, também vale pedir um hemograma para verificar se há anemia.</p>
+<h2>Quais são as opções de tratamento</h2>
+<p>O tratamento depende dos sintomas, da idade, do desejo de engravidar e da presença de outras condições, como endometriose e miomas. A diretriz da Sociedade de Obstetras e Ginecologistas do Canadá (SOGC, 2023) descreve as principais opções:</p>
+<ul>
+<li><strong>Medicamentos para os sintomas:</strong> anti-inflamatórios para a cólica e ácido tranexâmico para reduzir o sangramento. Ajudam nos quadros mais leves, mas não tratam a doença em si.</li>
+<li><strong>Tratamentos hormonais:</strong> são a primeira linha na maioria dos casos. O DIU hormonal com levonorgestrel costuma reduzir o sangramento e a dor e pode diminuir o volume do útero. Outros progestagênios, como o dienogeste, e as pílulas anticoncepcionais combinadas também são opções. Os análogos de GnRH (medicamentos que bloqueiam temporariamente a produção de hormônios pelos ovários) são eficazes, mas provocam sintomas de menopausa e são usados por períodos limitados.</li>
+<li><strong>Embolização das artérias uterinas:</strong> procedimento feito por radiologia intervencionista, que reduz o fluxo de sangue para o útero. Pode ser considerada em casos selecionados.</li>
+<li><strong>Cirurgia conservadora:</strong> a retirada das áreas de adenomiose preservando o útero pode ser indicada em situações específicas, principalmente na doença focal. É uma cirurgia complexa, e há risco de enfraquecer a parede do útero, o que exige cuidado em uma gravidez futura.</li>
+<li><strong>Histerectomia (retirada do útero):</strong> é o único tratamento definitivo, reservado a mulheres que não desejam mais engravidar e não tiveram boa resposta às outras opções. Na maioria dos casos, pode ser feita por técnicas minimamente invasivas, como a laparoscopia ou a cirurgia robótica.</li>
+</ul>
+<p>Algumas técnicas mais recentes para tratar a adenomiose preservando o útero ainda estão em fase de estudo e validação.</p>
+<h2>Adenomiose e gravidez</h2>
+<p>A adenomiose pode reduzir as chances de gravidez em algumas mulheres. Uma análise de nove estudos mostrou que, na fertilização in vitro, mulheres com adenomiose tiveram menos chance de engravidar e risco maior de aborto do que mulheres sem a doença. Os estudos são bastante diferentes entre si, e o impacto varia de caso para caso. Muitas mulheres com adenomiose engravidam normalmente. Para quem deseja ter filhos, o ideal é planejar o tratamento com seu ginecologista e, quando indicado, com um especialista em reprodução humana.</p>
+<div class="callout"><strong>Quando procurar avaliação</strong><p>Procure seu ginecologista se a menstruação exige trocar o absorvente a cada uma ou duas horas, traz coágulos grandes ou dura mais de sete dias, se a cólica atrapalha sua rotina ou se você sente cansaço e falta de ar sem motivo aparente. Sangramento muito intenso com tontura, desmaio ou palpitações deve ser avaliado em um pronto-atendimento.</p></div>
+''',
+refs=[('Dason ES et al. Guideline No. 437: Diagnosis and Management of Adenomyosis. J Obstet Gynaecol Can. 2023','https://doi.org/10.1016/j.jogc.2023.04.008'),
+      ('Naftalin J et al. How common is adenomyosis? A prospective study of prevalence using transvaginal ultrasound in a gynaecology clinic. Hum Reprod. 2012','https://doi.org/10.1093/humrep/des332'),
+      ('Etrusco A et al. Current Medical Therapy for Adenomyosis: From Bench to Bedside. Drugs. 2023','https://doi.org/10.1007/s40265-023-01957-7'),
+      ('Shats M et al. Updates on adenomyosis and fertility. Curr Opin Obstet Gynecol. 2025','https://doi.org/10.1097/GCO.0000000000001039'),
+      ('Vercellini P et al. Uterine adenomyosis and in vitro fertilization outcome: a systematic review and meta-analysis. Hum Reprod. 2014','https://doi.org/10.1093/humrep/deu041')],
+related=['colica-menstrual-forte-e-normal','endometriose-e-fertilidade']
+),
+dict(
 slug='endometriose-e-fertilidade',
 title='Endometriose e fertilidade: é possível engravidar?',
 cat='Endometriose', date='2026-12-01',
