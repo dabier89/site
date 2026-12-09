@@ -181,3 +181,5 @@ header nav a[aria-current="page"]{text-decoration:underline;text-decoration-colo
 @media(prefers-reduced-motion:reduce){.whats-float{transition:none}}
 @media(max-width:750px){footer .footer-line{padding-bottom:96px}}
 @media(max-width:750px){.bio .more-link.bio-more{display:table;margin:22px 0 0}}
+
+.cv-links{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:20px;padding-top:28px;border-top:1px solid #b8aa9c}.cv-links span{flex-basis:100%;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#786a60}.cv-links .button{border-radius:7px}.cv-links .button:hover{background:#23475a;color:#fff}@media(max-width:750px){.cv-links .button{flex:1 1 auto;text-align:center}}

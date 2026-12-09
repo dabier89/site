@@ -38,6 +38,10 @@ Atualizado em 27/11/2026.
   É o número certo para pacientes.
   - O (11) 2151-1681 é da unidade do Einstein e **não** é o WhatsApp do consultório.
 - **Telefones:** (11) 2151-9293 (Morumbi) e (11) 2151-8709.
+- **Perfis profissionais (desde 08/12/2026):** botões na página "O médico", seção "Formação e atuação", e no `sameAs` do JSON-LD de todas as páginas.
+  - Lattes: http://lattes.cnpq.br/9633449435630348
+  - LinkedIn: https://www.linkedin.com/in/drdanielcaraca/
+  - ORCID: https://orcid.org/0000-0002-2288-8202
 - **Instagram:** @dr.danielcaraca.
   - Usa os links nativos da bio: Site, Agendar Consulta (WhatsApp), Blog, Endometriose e Telemedicina.
   - O Linktree foi abandonado.
