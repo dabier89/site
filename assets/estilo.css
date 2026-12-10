@@ -183,3 +183,11 @@ header nav a[aria-current="page"]{text-decoration:underline;text-decoration-colo
 @media(max-width:750px){.bio .more-link.bio-more{display:table;margin:22px 0 0}}
 
 .cv-links{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:20px;padding-top:28px;border-top:1px solid #b8aa9c}.cv-links span{flex-basis:100%;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#786a60}.cv-links .button{border-radius:7px}.cv-links .button:hover{background:#23475a;color:#fff}@media(max-width:750px){.cv-links .button{flex:1 1 auto;text-align:center}}
+
+/* novo local (Pinheiros) */
+.location-status.location-new{color:#fff;background:#a27748;padding:5px 10px;border-radius:999px}
+.news-bar{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;background:#23475a;color:#fff;text-decoration:none;padding:12px 6%;font-size:15px;line-height:1.4;text-align:center}
+.news-bar:hover .news-cta{text-decoration:underline;text-underline-offset:4px}
+.news-tag{background:#a27748;color:#fff;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;padding:4px 10px;border-radius:999px;font-weight:600}
+.news-cta{font-weight:600;white-space:nowrap}
+@media(max-width:650px){.news-bar{font-size:14px;gap:8px;padding:12px 5%}}

@@ -10,7 +10,9 @@ Atualizado em 27/11/2026.
   - Endoscopia Ginecológica, RQE 832801.
   - Graduação e residência na FMUSP.
 - **Atendimento:** Hospital Israelita Albert Einstein, unidades Morumbi e Parque da Cidade.
-  Começa também no Einstein Pinheiros em fevereiro de 2027; esse endereço ainda não está no site.
+  E, a partir de fevereiro de 2027, no Einstein Pinheiros (Rua João Moura, 740, esquina com a Rua Teodoro Sampaio, CEP 05412-001, tel. (11) 2151-8709).
+  Agenda de Pinheiros aberta desde 10/12/2026: faixa "Novo local" no topo da página inicial e card em "Locais de atendimento".
+  Depois que os atendimentos começarem, trocar o selo do card para "Atendimento atual" e retirar a faixa do topo.
 - **Foco:** endometriose, incluindo a profunda, e cirurgia minimamente invasiva (laparoscopia, robótica e histeroscopia).
   Atende também ginecologia geral, obstetrícia e telemedicina.
 - **Tecnologia:** site estático em HTML e CSS, todo o estilo em `assets/estilo.css`, imagens em webp.
@@ -107,7 +109,7 @@ Atualizado em 27/11/2026.
 
 ## Pendências e ideias
 - Página ou aba "Vídeos", quando o Dr. Daniel gravar conteúdos. Hoje ele só tem Instagram.
-- Endereço do Einstein Pinheiros, a partir de fevereiro de 2027.
+- Fev/2027: retirar a faixa "Novo local" e trocar o selo do card de Pinheiros para "Atendimento atual".
 - Foto do parto em resolução maior, se houver.
 - Ferramenta de estatísticas de acesso, para medir a origem das visitas. O Instagram já marca os links com `utm_source=ig`.
 - Fotos novas no Google Perfil da Empresa: o próprio Dr. Daniel vai subir.
