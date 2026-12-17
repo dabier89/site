@@ -56,7 +56,8 @@ Legenda: [ ] pendente · [x] publicado (com data)
 - [x] Ultrassom com preparo intestinal (2026-11-25)
 - [x] Endometriose e fertilidade: é possível engravidar? (2026-12-01)
 - [x] Adenomiose: o que é, sintomas e tratamento (2026-12-08)
-- [ ] Tratamento clínico da endometriose: opções hormonais e quando a cirurgia é indicada
+- [x] Tratamento clínico da endometriose: opções hormonais (2026-12-15)
+- [ ] Endometriose: quando a cirurgia é indicada (combinado com o Dr. Daniel para a terça seguinte ao tratamento clínico; citar e linkar o artigo de tratamento clínico; usar Zakhari A et al. Hum Reprod Update 2021, doi 10.1093/humupd/dmaa033, sobre tratamento hormonal após a cirurgia)
 - [ ] Cirurgia robótica em ginecologia: quando faz sentido
 - [ ] Miomas uterinos: quando tratar e quais são as opções
 - [ ] Histeroscopia: como é o exame e quando é usada para cirurgia

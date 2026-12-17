@@ -1,6 +1,41 @@
 # Artigos do blog — cada um: slug, título, categoria, data, resumo, corpo (HTML), referências
 POSTS=[
 dict(
+slug='tratamento-clinico-endometriose',
+title='Tratamento clínico da endometriose: quais são as opções hormonais?',
+cat='Endometriose', date='2026-12-15',
+desc='Muitas mulheres com endometriose controlam a dor com medicamentos. Conheça as opções hormonais, como elas agem e quais são os efeitos mais comuns.',
+body='''
+<p class="lead">Quando recebem o diagnóstico de endometriose, muitas mulheres imaginam que a cirurgia será inevitável. Na prática, boa parte delas controla bem os sintomas com medicamentos. Conhecer as opções ajuda a decidir, junto com o seu médico, o tratamento mais adequado para o seu caso.</p>
+<h2>O que o tratamento clínico pode fazer</h2>
+<p>A endometriose é uma doença inflamatória e crônica, em que um tecido parecido com o endométrio (o revestimento interno do útero) cresce fora do útero. Esse tecido responde aos hormônios do ciclo menstrual, principalmente ao estrogênio. Por isso, a maior parte dos tratamentos age reduzindo o estímulo hormonal e, muitas vezes, interrompendo a menstruação.</p>
+<p>O objetivo é controlar a dor e melhorar a qualidade de vida. Os medicamentos não eliminam as lesões, por isso o tratamento geralmente é de longo prazo. A diretriz da Sociedade Europeia de Reprodução Humana e Embriologia (ESHRE, 2022) reconhece que o tratamento hormonal pode ser iniciado com base nos sintomas e nos exames de imagem, sem uma cirurgia para confirmar o diagnóstico.</p>
+<h2>As opções de primeira linha</h2>
+<p>Para a maioria das mulheres que não estão tentando engravidar, o tratamento começa por medicamentos com boa experiência de uso:</p>
+<ul>
+<li><strong>Progestagênios:</strong> hormônios semelhantes à progesterona, como o dienogeste e o desogestrel, usados por via oral. Uma revisão Cochrane de 2025, que reuniu 33 estudos, concluiu que eles provavelmente reduzem a dor e a cólica menstrual em comparação com placebo. Os efeitos mais comuns são pequenos sangramentos irregulares, alterações de humor e, em algumas mulheres, ganho de peso.</li>
+<li><strong>Pílula anticoncepcional combinada:</strong> com estrogênio e progestagênio, pode ser usada de forma contínua, sem pausa, para evitar a menstruação. Nos estudos que compararam as duas opções, o alívio da dor foi semelhante ao dos progestagênios. Ela não é indicada para mulheres com alguns fatores de risco, como enxaqueca com aura, tabagismo após os 35 anos ou histórico de trombose.</li>
+<li><strong>DIU hormonal com levonorgestrel e implante de etonogestrel:</strong> liberam progestagênio de forma contínua e também podem ajudar no controle da dor, sem depender do uso diário.</li>
+</ul>
+<p>Analgésicos e anti-inflamatórios podem ser associados nas crises de dor. A escolha leva em conta os sintomas, os efeitos colaterais, a necessidade de contracepção e as preferências de cada mulher.</p>
+<h2>Quando a primeira opção não funciona</h2>
+<p>Se a dor não melhora o suficiente ou os efeitos colaterais incomodam, é possível trocar de medicamento. Quando a primeira linha não resolve, a diretriz da ESHRE indica opções que bloqueiam de forma mais intensa a produção de hormônios pelos ovários:</p>
+<ul>
+<li><strong>Agonistas de GnRH:</strong> injeções mensais ou trimestrais que induzem um estado semelhante à menopausa. Funcionam bem, mas provocam ondas de calor, secura vaginal e perda de massa óssea. Por isso, costumam ser usados por tempo limitado e associados a uma pequena dose de hormônios, chamada de terapia <em>add-back</em>, que reduz esses efeitos.</li>
+<li><strong>Antagonistas de GnRH orais:</strong> uma classe mais recente, em comprimidos. A relugolix, combinada a doses baixas de estradiol e noretisterona, foi testada em dois grandes estudos publicados na revista The Lancet em 2022: cerca de três em cada quatro mulheres tiveram melhora importante da cólica, contra cerca de três em cada dez no grupo placebo, com pequena variação da densidade óssea. Esses medicamentos já foram aprovados em outros países, como nos Estados Unidos e na Europa.</li>
+</ul>
+<p>Quando os medicamentos não controlam os sintomas, ou em situações específicas, a cirurgia pode ser indicada. Essa decisão também é individual.</p>
+<h2>Medicamentos e gravidez</h2>
+<p>A maioria dos tratamentos hormonais impede a ovulação. Eles controlam a dor, mas não aumentam a fertilidade e precisam ser suspensos quando a mulher decide tentar engravidar. Se esse é o seu plano, converse com seu médico para organizar a transição. Saiba mais no artigo sobre <a href="../blog/endometriose-e-fertilidade.html">endometriose e fertilidade</a>.</p>
+<div class="callout"><strong>Quando procurar avaliação</strong><p>Procure seu ginecologista se a dor continua atrapalhando sua rotina apesar do tratamento, se os efeitos colaterais estão difíceis de tolerar ou se você pensa em engravidar. Não interrompa nem troque o medicamento por conta própria. Dor pélvica súbita e muito intensa, febre ou vômitos persistentes devem ser avaliados em um pronto-atendimento.</p></div>
+''',
+refs=[('Becker CM et al. ESHRE guideline: endometriosis. Hum Reprod Open. 2022','https://doi.org/10.1093/hropen/hoac009'),
+      ('Chen I et al. Progestagens for pain symptoms associated with endometriosis. Cochrane Database Syst Rev. 2025','https://doi.org/10.1002/14651858.CD002122.pub3'),
+      ('Alonso A et al. Medical management of endometriosis. Curr Opin Obstet Gynecol. 2024','https://doi.org/10.1097/GCO.0000000000000983'),
+      ('Giudice LC et al. Once daily oral relugolix combination therapy versus placebo in patients with endometriosis-associated pain (SPIRIT 1 and 2). Lancet. 2022','https://doi.org/10.1016/S0140-6736(22)00622-5')],
+related=['endometriose-e-fertilidade','endometriose-profunda-diagnostico']
+),
+dict(
 slug='adenomiose-sintomas-e-tratamento',
 title='Adenomiose: o que é, quais são os sintomas e como é o tratamento',
 cat='Ginecologia', date='2026-12-08',
